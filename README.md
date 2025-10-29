@@ -57,6 +57,13 @@
 | **NLP Sentiment Analysis** | BERT, Transformers, PyTorch | [💬 View](https://github.com/ArghyadeepAich/Sentiment-Analysis) |
 | **Netflix & Friends Dashboards** | Tableau, Excel | [📈 View](https://public.tableau.com/app/profile/arghyadeep.aich) |
 
+---
+
+### 🏆 Highlights & Recognition
+🎖 IBM Data Analytics Virtual Internship  
+🎖 Tableau Public Contributor  
+🎖 Machine Learning Foundations (Coursera)  
+🎖 Published Dashboards on TV-Show Analytics  
 
 ---
 
