@@ -9,7 +9,7 @@
 ### 🧭 About Me
 > Passionate about uncovering patterns, crafting insights, and building ML-driven solutions that drive measurable impact.
 
-- 🎓 **BSc (Hons) Data Analytics** — Delhi Skill & Entrepreneurship University  
+- 🎓 **BSc  Data Analytics** — Delhi Skill & Entrepreneurship University  
 - 🧠 Exploring **AI for Social Impact** and **Applied Machine Learning Research**  
 - 💼 Interests: *Data Science, NLP, Business Analytics, and Predictive Modelling*  
 - 🌐 Portfolio: [arghyadeepaich.vercel.app](https://arghyadeepaich.vercel.app)  
